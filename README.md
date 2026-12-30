@@ -1,2 +1,9 @@
 # orch-b0-lab
-Laboratorio experimental de permisos y automatización
+
+Repositorio descartable para probar reglas de ramas y permisos de GitHub.
+
+- Todo el contenido es sintético. No hay código de ningún producto ni datos reales.
+- No se aceptan contribuciones externas.
+- Se eliminará al terminar las pruebas.
+
+`estado.txt` controla la prueba: con `ok` termina bien; con cualquier otro valor, falla.
