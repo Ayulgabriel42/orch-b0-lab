@@ -11,3 +11,5 @@ Repositorio descartable para probar reglas de ramas y permisos de GitHub.
 B0-B: prueba de invalidacion de aprobacion.
 
 B0-B: control de CI y renovacion de la aprobacion.
+
+B0-B: cierre de pruebas 11 y 8 (laboratorio).
