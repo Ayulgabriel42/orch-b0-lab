@@ -24,3 +24,5 @@ jobs:
           persist-credentials: false
       - name: Comprobar el valor sintético
         run: test "$(cat estado.txt)" = "ok"
+
+# B0-B: prueba 16
