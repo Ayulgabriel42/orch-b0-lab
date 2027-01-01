@@ -9,3 +9,5 @@ Repositorio descartable para probar reglas de ramas y permisos de GitHub.
 `estado.txt` controla la prueba: con `ok` termina bien; con cualquier otro valor, falla.
 
 B0-B: prueba de invalidacion de aprobacion.
+
+B0-B: control de CI y renovacion de la aprobacion.
